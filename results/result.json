@@ -1,0 +1,17 @@
+{
+ "name": "pub4_qwen2audio",
+ "group": "P4_PUB",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not above 0.45",
+ "metric": "accuracy (3 synthetic sound classes)",
+ "value": 0.3333,
+ "chance": 0.3333,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.064,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 15:22",
+ "notes": "Qwen2-Audio 7B Instruct; rows beep / noise / siren, columns + unparsed [[0, 0, 40, 0], [0, 0, 40, 0], [0, 0, 40, 0]]; peak VRAM 15.8 GiB; seed 777"
+}
